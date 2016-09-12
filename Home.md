@@ -1,0 +1,1 @@
+To backup entries, go to 'Settings' and then click 'Backup investments to .txt file.' After that, right click and press 'Save as' and save it as a .txt file.
